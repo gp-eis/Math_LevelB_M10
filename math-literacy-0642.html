@@ -9494,7 +9494,7 @@ function builders(key){ if(typeof M10B!=='undefined'&&W1&&W1.m10){ var mb=m10Bui
 function tmData(act){ var i=act==='tm1'?0:1; return W1.tm1[i]; }
 function runAct(){ seq++; stopAudio(); var act=acts[ai]; curAct=act; var _ap3=document.getElementById('m9_app'); if(_ap3){ _ap3.classList.toggle('wk3',FORM); _ap3.classList.toggle('wkf1',false); _ap3.classList.toggle('wkf2',false); _ap3.classList.toggle('wkf12',false); _ap3.classList.toggle('m10b',true);   /* M10B: no Month 9 week-1/2 exceptions */ _ap3.classList.toggle('wk4',FORM&&WN===4&&typeof M10B==='undefined'); _ap3.classList.toggle('m10w4',FORM&&WN===4&&typeof M10B!=='undefined');   /* A0 G1 (SITE-M10-W4-B): the Month 9 week-4 class and its 142 CSS rules never on a Month 10 week 4; m10w4 = the Month 10 week-4 marker for m10b_w4.css */ }   /* W12FORM: wk3 = the one-page form (weeks 1-3); wkf1 / wkf2 = the week's own exceptions */ var a=W1[act], grp=act.replace(/[0-9]/g,''); var tmx=(grp==='tm');
   $('ribbon').textContent=(typeof M10B!=='undefined'&&a&&a.ribbon)?a.ribbon:tmx?((WN===4&&(W1.tm1||[]).filter(function(q){ return q.act===act; }).map(function(q){ return q.ribbon; })[0])||(TMR[LV]&&TMR[LV][act])||'Thinking Math'):((a&&a.ribbon)||TITLES[grp]); $('title').textContent=TITLES[grp];   /* SW1R1: G1 - no 'Activity N' label */
-  rounds=builders(act); ri=(window.__w14ri?window.__w14ri(act,rounds):0)/*W14-B*/; lit=0; buildStars(rounds.filter(function(f){ return !f._ex; }).length); litStars(); $('end').hidden=true; hideNext(); clearStage(); setQ(''); locked=true;
+  rounds=builders(act); ri=0; lit=0; buildStars(rounds.filter(function(f){ return !f._ex; }).length); litStars(); $('end').hidden=true; hideNext(); clearStage(); setQ(''); locked=true;
   present(act,function(){ var go10=function(){ if(rounds.length) runRound(); }; if(window.M10Speak&&M10Speak.atStart({week:WN,act:act},go10)) return; go10(); }); }   /* M10 P3 */
 function burst3(e){   /* MN2 L8-03 (LOOK 8; skill L18): week 3 - a FULL burst over the end screen that NEVER crosses 'You did it!' or the buttons: the band
    from 24 px above the title to 24 px below the buttons is kept clear - every piece fades out WHOLE before it reaches that band (and before any edge of
@@ -12475,7 +12475,7 @@ M10Speak.setup({voices:{count:'m10_count123'}});
 
 /* SPEAK-REBUILD extra data */
 /* SPEAK-REBUILD extra data (lane SITE-M10-SPEAK-REBUILD-1): word times of the model lines, the sentence pictures, the talking characters */
-M10Speak.extra({"weeks":{"1":{"S1":{"wt":[[0.0,0.44],[0.44,0.58],[0.58,0.7],[0.7,1.08]]},"S2":{"wt":[[0.0,0.22],[0.22,0.74],[0.74,1.04],[1.04,1.52],[1.52,2.08]]},"S3":{"wt":[[0.0,0.24],[0.24,0.66],[0.66,0.92],[0.92,1.46],[1.46,2.0]]},"S4":{"wt":[[0.0,0.34],[0.34,0.6],[0.6,1.04],[1.04,1.44],[1.44,1.88]],"pic":{"src":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/speak/w1_S4.jpg","spots":{"ten":[[0.073,0.327,0.552,0.446]],"five":[[0.522,0.585,0.432,0.198]]},"all":["fifteen","plus"]}},"S5":{"wt":[[0.0,0.74],[0.74,1.02],[1.02,1.36],[1.36,1.7],[1.7,1.98]]},"S6":{"wt":[[0.0,0.46],[0.46,0.6],[0.6,0.8],[0.8,1.28]],"pic":{"none":1,"why":"the numbers 24 / 19 for more T-shirts - no T-shirts"}}},"2":{"S1":{"wt":[[0.0,0.42],[0.42,0.56],[0.56,0.72],[0.72,0.98]]},"S2":{"wt":[[0.0,0.38],[0.38,0.74],[0.74,1.04],[1.04,1.42],[1.42,1.78],[1.78,1.92],[1.92,2.26]]},"S3":{"wt":[[0.0,0.3],[0.3,0.66],[0.66,1.02],[1.02,1.18],[1.18,1.58]]},"S4":{"wt":[[0.0,0.36],[0.36,0.58],[0.58,0.88],[0.88,1.32]]},"S5":{"wt":[[0.0,0.36],[0.36,0.66],[0.66,1.04],[1.04,1.3],[1.3,1.78],[1.78,2.12],[2.12,2.42]]},"S6":{"wt":[[0.0,0.38],[0.38,0.58],[0.58,0.78],[0.78,1.52],[1.52,1.9]],"pic":{"none":1,"why":"QA B R02: one apple on a box for twenty-six apples"}}},"3":{"S1":{"wt":[[0.0,0.42],[0.42,0.58],[0.58,0.72],[0.72,1.2]]},"S2":{"wt":[[0.0,0.44],[0.98,1.28],[1.72,2.12],[2.62,2.72]]},"S3":{"wt":[[0.0,0.36],[0.36,0.58],[0.58,0.82],[0.82,1.0],[1.0,1.12],[1.12,1.2],[1.2,1.48]],"pic":{"src":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/speak/w3_S3.jpg","spots":{"bees":[[0.23,0.26,0.16,0.25],[0.42,0.07,0.16,0.25],[0.62,0.28,0.15,0.26]]},"all":["morning"],"from":"SPK_CAN_B_w3S3_v2_v1.jpg"}},"S4":{"wt":[[0.0,0.62],[0.62,0.96],[0.96,1.32],[1.32,1.66]]},"S5":{"wt":[[0.0,0.42],[0.42,0.72],[0.72,1.18],[1.18,1.54],[1.54,2.08],[2.08,2.48],[2.48,2.8]]},"S6":{"wt":[[0.0,0.94],[0.94,1.24],[1.24,1.5],[1.5,1.84]]}},"4":{"S1":{"wt":[[0.0,0.44],[0.44,0.66],[0.66,0.82],[0.82,1.16],[1.16,1.68]]},"S2":{"wt":[[0.0,0.3],[0.3,0.54],[0.54,0.8],[0.8,1.32],[1.32,1.66],[1.66,1.94],[1.94,2.14],[2.14,2.44]]},"S3":{"wt":[[0.0,0.34],[0.34,0.6],[0.6,0.92],[0.92,1.08],[1.08,1.4]],"pic":{"src":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/speak/w4_S3.jpg","spots":{"pairs":[[0.16,0.08,0.68,0.23],[0.16,0.37,0.68,0.27],[0.16,0.67,0.68,0.26]]},"all":["bats"],"from":"SPK_CAN_B_w4S3_v3_v1.jpg"}},"S4":{"wt":[[0.0,0.44],[0.44,0.84],[0.84,1.18],[1.18,1.56],[1.56,1.98]]},"S5":{"wt":[[0.0,0.54],[0.54,0.92],[0.92,1.12],[1.12,1.42]]},"S6":{"wt":[[0.0,0.3],[0.3,0.62],[0.62,0.92],[0.92,1.24],[1.24,1.52]]}}},"chars":{"parrot":{"still":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_s.png","idle":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_idle.webm","talk":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_talk.webm"},"coover":{"still":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_s.png","idle":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_idle.webm","talk":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_talk.webm"}}});
+M10Speak.extra({"weeks":{"1":{"S1":{"wt":[[0.0,0.44],[0.44,0.58],[0.58,0.7],[0.7,1.08]]},"S2":{"wt":[[0.0,0.22],[0.22,0.74],[0.74,1.04],[1.04,1.52],[1.52,2.08]]},"S3":{"wt":[[0.0,0.24],[0.24,0.66],[0.66,0.92],[0.92,1.46],[1.46,2.0]]},"S4":{"wt":[[0.0,0.34],[0.34,0.6],[0.6,1.04],[1.04,1.44],[1.44,1.88]],"pic":{"src":"assets/m10/speak/w1_S4.jpg","spots":{"ten":[[0.073,0.327,0.552,0.446]],"five":[[0.522,0.585,0.432,0.198]]},"all":["fifteen","plus"]}},"S5":{"wt":[[0.0,0.74],[0.74,1.02],[1.02,1.36],[1.36,1.7],[1.7,1.98]]},"S6":{"wt":[[0.0,0.46],[0.46,0.6],[0.6,0.8],[0.8,1.28]],"pic":{"none":1,"why":"the numbers 24 / 19 for more T-shirts - no T-shirts"}}},"2":{"S1":{"wt":[[0.0,0.42],[0.42,0.56],[0.56,0.72],[0.72,0.98]]},"S2":{"wt":[[0.0,0.38],[0.38,0.74],[0.74,1.04],[1.04,1.42],[1.42,1.78],[1.78,1.92],[1.92,2.26]]},"S3":{"wt":[[0.0,0.3],[0.3,0.66],[0.66,1.02],[1.02,1.18],[1.18,1.58]]},"S4":{"wt":[[0.0,0.36],[0.36,0.58],[0.58,0.88],[0.88,1.32]]},"S5":{"wt":[[0.0,0.36],[0.36,0.66],[0.66,1.04],[1.04,1.3],[1.3,1.78],[1.78,2.12],[2.12,2.42]]},"S6":{"wt":[[0.0,0.38],[0.38,0.58],[0.58,0.78],[0.78,1.52],[1.52,1.9]],"pic":{"none":1,"why":"QA B R02: one apple on a box for twenty-six apples"}}},"3":{"S1":{"wt":[[0.0,0.42],[0.42,0.58],[0.58,0.72],[0.72,1.2]]},"S2":{"wt":[[0.0,0.44],[0.98,1.28],[1.72,2.12],[2.62,2.72]]},"S3":{"wt":[[0.0,0.36],[0.36,0.58],[0.58,0.82],[0.82,1.0],[1.0,1.12],[1.12,1.2],[1.2,1.48]],"pic":{"src":"assets/m10/speak/w3_S3.jpg","spots":{"bees":[[0.23,0.26,0.16,0.25],[0.42,0.07,0.16,0.25],[0.62,0.28,0.15,0.26]]},"all":["morning"],"from":"SPK_CAN_B_w3S3_v2_v1.jpg"}},"S4":{"wt":[[0.0,0.62],[0.62,0.96],[0.96,1.32],[1.32,1.66]]},"S5":{"wt":[[0.0,0.42],[0.42,0.72],[0.72,1.18],[1.18,1.54],[1.54,2.08],[2.08,2.48],[2.48,2.8]]},"S6":{"wt":[[0.0,0.94],[0.94,1.24],[1.24,1.5],[1.5,1.84]]}},"4":{"S1":{"wt":[[0.0,0.44],[0.44,0.66],[0.66,0.82],[0.82,1.16],[1.16,1.68]]},"S2":{"wt":[[0.0,0.3],[0.3,0.54],[0.54,0.8],[0.8,1.32],[1.32,1.66],[1.66,1.94],[1.94,2.14],[2.14,2.44]]},"S3":{"wt":[[0.0,0.34],[0.34,0.6],[0.6,0.92],[0.92,1.08],[1.08,1.4]],"pic":{"src":"assets/m10/speak/w4_S3.jpg","spots":{"pairs":[[0.16,0.08,0.68,0.23],[0.16,0.37,0.68,0.27],[0.16,0.67,0.68,0.26]]},"all":["bats"],"from":"SPK_CAN_B_w4S3_v3_v1.jpg"}},"S4":{"wt":[[0.0,0.44],[0.44,0.84],[0.84,1.18],[1.18,1.56],[1.56,1.98]]},"S5":{"wt":[[0.0,0.54],[0.54,0.92],[0.92,1.12],[1.12,1.42]]},"S6":{"wt":[[0.0,0.3],[0.3,0.62],[0.62,0.92],[0.92,1.24],[1.24,1.52]]}}},"chars":{"parrot":{"still":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_s.png","idle":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_idle.webm","talk":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/parrot3d_talk.webm"},"coover":{"still":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_s.png","idle":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_idle.webm","talk":"https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/m10/talk/coover3d_talk.webm"}}});
 
 </script><!--M10WEEKS-END-->
 <script id="m10bPoster">/* SITE-M10-W3-B-2: the weeks 1-2 concept film posters (L25-L26): the poster attribute AND, while the film is at its start and paused, the poster drawn over the player whole (contain) - the player paints its own first frame (a plain sky) over the poster attribute */(function(){ var PS={1:'https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/videos/thumbs/m10w1_concept.png?v=4701e5a2',2:'https://pub-aa69c309a877446c857c4f2564279578.r2.dev/month10/math/20261130-w1234/Math_LevelB_M10/assets/videos/thumbs/m10w2_concept.png?v=1b001d54'}; var arm=function(){ var vp=document.getElementById('v_player'); if(!vp){ setTimeout(arm,500); return; } var ov=null; setInterval(function(){ var u=M9MathStream.originalSource(vp), m=/m10b_concept_week([12])/.exec(u), on=!!m, P=m?PS[m[1]]:''; if(on&&vp.getAttribute('poster')!==P) vp.setAttribute('poster',P); if(ov&&on&&ov.getAttribute('src')!==P) ov.src=P; if(on&&!ov){ ov=document.createElement('img'); ov.className='m10bPosterOv'; ov.alt=''; ov.setAttribute('aria-hidden','true'); ov.src=P; ov.style.cssText='position:absolute;object-fit:contain;pointer-events:none;z-index:1;background:#fff8ee;border-radius:inherit;'; vp.parentNode.insertBefore(ov,vp.nextSibling); } if(ov){ var show=on&&vp.paused&&vp.currentTime<0.05&&vp.offsetWidth>0; if(show){ var par=ov.parentNode; if(getComputedStyle(par).position==='static') par.style.position='relative'; ov.style.left=vp.offsetLeft+'px'; ov.style.top=vp.offsetTop+'px'; ov.style.width=vp.offsetWidth+'px'; ov.style.height=vp.offsetHeight+'px'; } ov.style.display=show?'block':'none'; } },200); }; if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',arm); else arm(); })();</script>
@@ -13957,110 +13957,7 @@ html[data-m10fixb-k2] #m9_app .m10sGameCard.m10fixK6.k6nw .m10sWords{white-space
   document.documentElement.setAttribute('data-m10fixb-k2',(s.ok?'ok':'NOFIT')+(s.phoneQ?' phoneQ':'')+(s.b==='c'?' formC':(s.b==='s'?' formS':(s.b?' formB':' formA')))+' fs='+s.fs.toFixed(1)+' lf='+s.lf.toFixed(1)+' W='+Math.round(s.W)+' top='+Math.round(s.top-A.t)+' h='+Math.round(r.b-r.t));
  }
  function frame(){ try{ tick(); }catch(x){} requestAnimationFrame(frame); } requestAnimationFrame(frame); })();</script>
-<!--W14-B-BEGIN--><style id="w14FCss">
-/* W3FEAT-B (lane SITE-M10-W3-FEAT-B 2026-12-11): week 2's STEP3-B look, copied rule for rule onto week 3's own ids (#r2dAllBtn3, #r2dAll3, .s3c3) */
-.vidCtl{--vb:clamp(50px,calc(3vw + 39px),100px);flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(8px,1.1vw,18px);
-  width:min(100%,1200px);margin:0.6vh auto 0.2vh;visibility:hidden;}
 
-.vidCtl.on{visibility:visible;}
-
-.vidCtl .vcB{flex:0 0 auto;width:var(--vb);height:var(--vb);border:0;border-radius:50%;background:#2f86d6;color:#fff;cursor:pointer;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;gap:0;padding:0;box-shadow:0 4px 0 rgba(20,70,120,.45);font:800 calc(var(--vb)*0.24)/1 'Fredoka',sans-serif;touch-action:manipulation;}
-
-.vidCtl .vcB svg{width:52%;height:52%;fill:#fff;}
-
-.vidCtl .vcB:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(20,70,120,.45);}
-
-.vidCtl .vidToggle,.vidCtl .vcPP{width:calc(var(--vb)*1.2)!important;height:calc(var(--vb)*1.2)!important;margin:0!important;opacity:1!important;pointer-events:auto!important;}
-
-.vidCtl .vidToggle .ic{width:50%!important;height:50%!important;}
-
-.vidCtl .vcPP{background:#e0424f;}
-
-.vidCtl .vcSeekW{flex:1 1 240px;min-width:200px;display:flex;align-items:center;gap:clamp(8px,1vw,16px);}
-
-.vidCtl input[type=range]{flex:1 1 auto;min-width:0;height:var(--vb);margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;touch-action:none;
-  --kn:clamp(36px,calc(var(--vb)*0.62),56px);--pc:0%;}
-
-.vidCtl input[type=range]::-webkit-slider-runnable-track{height:clamp(14px,calc(var(--vb)*0.24),22px);border-radius:12px;background:linear-gradient(90deg,#e0424f var(--pc),#d6dde3 var(--pc));}
-
-.vidCtl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:var(--kn);height:var(--kn);border-radius:50%;background:#fff;border:5px solid #e0424f;box-shadow:0 3px 6px rgba(0,0,0,.3);
-  margin-top:calc((clamp(14px,calc(var(--vb)*0.24),22px) - var(--kn))/2);}
-
-.vidCtl .vcTime{flex:0 0 auto;font:800 clamp(14px,calc(0.9vw + 10px),28px)/1 'Fredoka',sans-serif;color:#33404a;font-variant-numeric:tabular-nums;white-space:nowrap;}
-
-#s3Song .vidCtl{visibility:visible;}</style><script id="w14FJs">/* W14-B frame side (lane SITE-M10-W3-W14-B 2026-12-12): Level B WEEKS 1 AND 4 ONLY (?r2dembed + r2dwk=1|4).
-   (P1) the concept video's back 10 / play / forward 10 / seek / time row - week 3's W3FEAT-B row, same classes (.vidCtl .vcB .vcSeekW .vcTime), own ids;
-   (P2) a list tile's round: bkr=w14i<n> starts the act at round n (week 1 page: the start line calls __w14ri; weeks 2-4 page: week 2's __s3ri is wrapped for week 4 only). */
-(function(){
-'use strict';
-var QS=location.search, EMB=/[?&]r2dembed=/.test(QS), WK=(QS.match(/[?&]r2dwk=(\d+)/)||[])[1]||'';
-if(!EMB||(WK!=='1'&&WK!=='4')) return;
-var SW={p1:1,p2:1}; try{ var ps=parent&&parent.__w14; if(ps){ SW.p1=ps.p1; SW.p2=ps.p2; } }catch(e){}
-document.documentElement.setAttribute('data-w14b','frame wk'+WK);
-/* (P2) round start */
-var BK=(QS.match(/[?&]bkr=w14i(\d+)/)||[])[1], used=false;
-function ri(rounds){ if(!SW.p2||BK==null||used) return null; used=true; var n=+BK; window.__w14start=n; return Math.max(0,Math.min(n,(rounds&&rounds.length?rounds.length:1)-1)); }
-window.__w14ri=function(act,rounds){ var n=ri(rounds); return n==null?0:n; };
-if(WK==='4'){ var o=window.__s3ri; if(typeof o==='function'&&!o.__w14){ var w=function(W1,act,rounds){ var n=ri(rounds); return n==null?o.apply(this,arguments):n; }; w.__w14=1; window.__s3ri=w; } }
-/* (P1) the video row */
-function $(id){ return document.getElementById(id); }
-function mmss(s){ s=Math.max(0,Math.floor(s||0)); return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
-function wire(v,row,sk,tm,bk,fw){ if(!v||!row||row.__w) return; row.__w=1; var drag=false;
-  function dur(){ return (isFinite(v.duration)&&v.duration>0)?v.duration:0; }
-  function paint(){ var d=dur(), c=v.currentTime||0; if(!drag&&d){ sk.value=String(Math.round(c/d*1000)); } sk.style.setProperty('--pc',(sk.value/10)+'%'); tm.textContent=mmss(drag&&d?sk.value/1000*d:c)+' / '+mmss(d); }
-  function seekTo(t){ var d=dur(); if(!d) return; t=Math.max(0,Math.min(d-0.25,t)); try{ v.currentTime=t; }catch(e){} paint(); }
-  function nudge(s){ seekTo((v.currentTime||0)+s); }
-  bk.addEventListener('click',function(){ nudge(-10); }); fw.addEventListener('click',function(){ nudge(10); });
-  sk.addEventListener('pointerdown',function(){ drag=true; });
-  sk.addEventListener('input',function(){ drag=true; paint(); var d=dur(); if(d) try{ v.currentTime=sk.value/1000*d; }catch(e){} });
-  function end(){ if(!drag) return; drag=false; var d=dur(); if(d) seekTo(sk.value/1000*d); }
-  sk.addEventListener('change',end); sk.addEventListener('pointerup',end); sk.addEventListener('pointercancel',end);
-  ['timeupdate','loadedmetadata','durationchange','seeked','emptied','play','pause'].forEach(function(e){ v.addEventListener(e,paint); });
-  paint(); return {nudge:nudge,seekTo:seekTo}; }
-var tries=0;
-function vidSetup(){ if(!SW.p1) return; var tg=$('v_playPause'), v=$('v_player'); if(!tg||!v||$('v_ctl14')) return;
-  if($('v_ctl')){ if(++tries<100) setTimeout(vidSetup,50); return; }
-  var row=document.createElement('div'); row.className='vidCtl'; row.id='v_ctl14'; row.setAttribute('role','group'); row.setAttribute('aria-label','Video controls');
-  row.innerHTML='<button type="button" class="vcB" id="v_back10_14" aria-label="Back 10 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6 4 12l7 6z M20 6l-7 6 7 6z"/></svg><span>10</span></button>'
-    +'<button type="button" class="vcB" id="v_fwd10_14" aria-label="Forward 10 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l7 6-7 6z M13 6l7 6-7 6z"/></svg><span>10</span></button>'
-    +'<div class="vcSeekW"><input type="range" id="v_seek14" min="0" max="1000" step="1" value="0" aria-label="Video position"><span class="vcTime" id="v_time14">0:00 / 0:00</span></div>';
-  tg.parentNode.insertBefore(row,tg); row.insertBefore(tg,$('v_fwd10_14'));
-  var api=wire(v,row,$('v_seek14'),$('v_time14'),$('v_back10_14'),$('v_fwd10_14')); if(!api) return; window.__vctl14=api;
-  v.addEventListener('playing',function(){ row.classList.add('on'); }); v.addEventListener('loadedmetadata',function(){ row.classList.add('on'); }); if(v.readyState>=1) row.classList.add('on'); v.addEventListener('emptied',function(){ row.classList.remove('on'); });
-  document.addEventListener('keydown',function(e){ if(!row.classList.contains('on')||!row.getClientRects().length) return; if(e.key==='ArrowLeft'){ api.nudge(-10); e.preventDefault(); } else if(e.key==='ArrowRight'){ api.nudge(10); e.preventDefault(); } });
-  addEventListener('message',function(ev){ var d=ev.data||{}; if(d.r2d==='seek'&&isFinite(d.d)) api.nudge(Number(d.d)); }); }
-if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',vidSetup); else vidSetup();
-})();
-</script><!--W14-B-END--><!--LISTNOPRES-B-BEGIN--><script id="listNoPresB">/* LISTNOPRES-B v2 (lane SITE-M10-W3-LNP-B 2026-12-12; William 12/12 19:47 "when choosing from the all activities tab, don't let the presenting character come up" / "every time i move between the activities on the All Activities tab, there is the presenting character that comes up, saying the same shit"). WEEKS 1, 2, 3, 4. Replaces v1 of lane NW-B (whose host half sat in the frame page and never ran).
- HOST (the page without ?r2dembed - math-literacy.html, packed as math-literacy-main.html): window.__shell.jump is called ONLY by the 'All activities' lists (week 1/4 W14-B, week 2 STEP3-B, week 3 W3FEAT-B / org3). During that call the frame URL (built through window.__s3q) gets &r2dnopres=1. If the act's frame already exists and is not made fresh (a re-entry), the frame is first told {r2d:'lnpskip'} (it is paused at that moment). A tab, the strip button and 'Next activity' do not call jump - they still show the presenting character.
- FRAME (?r2dembed=...): with &r2dnopres=1, while #m9_pres is up HTMLMediaElement play() is refused (no clip, no voice starts) and the presenter's OWN skip path (#m9_pres._done) is taken at once; then play() is restored (disarmed after the first skip, or 20 s). On {r2d:'lnpskip'} a presenter still up is ended by the same _done path.
- Switch LISTNOPRES_ON: window.__lnpB={on:0} before load switches it off. Markers: html[data-lnpb] (host / frame / armed / skipped ...), window.__lnpLog. */
-(function(){ var SW=window.__lnpB||{on:1}; if(SW.on===0) return;
- var LG=window.__lnpLog=window.__lnpLog||[], DE=document.documentElement, EMB=/[?&]r2dembed=/.test(location.search), T0=Date.now();
- var mark=function(v){ try{ DE.setAttribute('data-lnpb',v); }catch(e){} };
- if(EMB){
-  var pres=function(){ var b=document.getElementById('m9_pres'); return (b&&!b.hidden&&typeof b._done==='function')?b:null; };
-  var armed=false, op=HTMLMediaElement.prototype.play;
-  var off=function(why){ if(!armed) return; armed=false; HTMLMediaElement.prototype.play=op; LG.push(['off',why,Date.now()-T0]); };
-  var skipNow=function(why){ var b=pres(); if(!b) return false; var f=b._done; off('skipped'); LG.push(['skip',why,Date.now()-T0]); mark('skipped '+why); setTimeout(f,0); return true; };
-  addEventListener('message',function(ev){ var d=ev.data||{}; if(d.r2d!=='lnpskip') return; LG.push(['msg',Date.now()-T0]); if(!skipNow('reentry')) mark('reentry none'); });
-  if(/[?&]r2dnopres=1/.test(location.search)){
-   armed=true;
-   HTMLMediaElement.prototype.play=function(){ var b=document.getElementById('m9_pres'); if(armed&&b&&!b.hidden){ LG.push(['blocked',String(this.currentSrc||this.src||'').slice(-48),Date.now()-T0]); skipNow('list'); return Promise.resolve(); } return op.apply(this,arguments); };
-   var iv=setInterval(function(){ if(armed) skipNow('list'); if(!armed||Date.now()-T0>20000){ clearInterval(iv); off('timeout'); } },40);
-   mark('armed');
-  } else mark('frame');
-  return;
- }
- var t=0; (function hook(){ var s=window.__shell; if(!s||typeof s.jump!=='function'){ if(++t<600) setTimeout(hook,100); return; } if(s.__lnpB) return; s.__lnpB=1; var oj=s.jump;
-  s.jump=function(k,id,fresh){
-   if(!fresh){ [].forEach.call(document.querySelectorAll('iframe'),function(f){ try{ if(f.dataset&&f.dataset.id===id&&f.contentWindow){ f.contentWindow.postMessage({r2d:'lnpskip'},'*'); LG.push(['reentry',id,Date.now()-T0]); } }catch(e){} }); }
-   var oq=window.__s3q; window.__s3q=function(x){ var r=oq?oq(x):''; LG.push(['jump',x,Date.now()-T0]); return (r||'')+'&r2dnopres=1'; };
-   try{ return oj.apply(this,arguments); } finally{ window.__s3q=oq; }
-  };
-  mark('host'); })();
-})();</script><!--LISTNOPRES-B-END-->
 <!-- VIDBOX B BEGIN (lane SITE-M10-W3-VIDBOX-PACK 2026-12-13, the block of lane SITE-M10-W3-VIDEO-A): the Concept Video keeps ONE box from open to end; switch: window.VIDBOX_ON=false before this block -->
 <style id="VIDBOX_B_STYLE">
 html.vidbox body.vidFill .vidShell .vidTitle{display:none!important;}
